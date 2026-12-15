@@ -7,7 +7,7 @@ var map = new ol.Map({
         constrainResolution: false,
         maxZoom: 28,
         minZoom: 1,
-        extent: [638218.690708, 9956600.124535, 659716.307801, 9969931.980097],
+        //extent: [638218.690708, 9956600.124535, 659716.307801, 9969931.980097],
         projection: new ol.proj.Projection({
             code: 'EPSG:32747',
             //extent: [640220.701914, 9956704.183968, 652644.807944, 9969944.286387],
