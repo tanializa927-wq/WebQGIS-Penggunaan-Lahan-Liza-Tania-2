@@ -343,6 +343,7 @@ function onPointerMove(evt) {
 };
 
 map.on('pointermove', onPointerMove);
+map.on('singleclick', onPointerMove);
 
 var popupContent = '';
 var popupCoord = null;
